@@ -13,7 +13,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@fast-csv/format": "5.0.7",
+    "@fast-csv/format": "6.2.3",
     "@fast-csv/parse": "5.0.7",
     "@js-joda/core": "6.1.0",
     "@turf/bbox": "7.4.0",
