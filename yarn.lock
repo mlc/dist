@@ -42,12 +42,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@fast-csv/format@npm:5.0.7":
-  version: 5.0.7
-  resolution: "@fast-csv/format@npm:5.0.7"
-  dependencies:
-    lodash.escaperegexp: "npm:^4.1.2"
-  checksum: 10c0/0553cbdac921ce2c33438e301582777314c0fc0044276ef436cb497cd8e9067928799e5dbe6b730e5f71fc076a2ead66479cf69388d3ebef9780b6c19343d448
+"@fast-csv/format@npm:6.2.3":
+  version: 6.2.3
+  resolution: "@fast-csv/format@npm:6.2.3"
+  checksum: 10c0/3f7872af2ea50e0de46caa9c8bf2673001574a30976cfdf4ea13dbabed1bec58d5958008b3f6ec427c4a4ff2f7c83b59a3d2b0a0a2fed29d1cd1eda4b28bc5d1
   languageName: node
   linkType: hard
 
@@ -1014,7 +1012,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "dist@workspace:."
   dependencies:
-    "@fast-csv/format": "npm:5.0.7"
+    "@fast-csv/format": "npm:6.2.3"
     "@fast-csv/parse": "npm:5.0.7"
     "@js-joda/core": "npm:6.1.0"
     "@swc-node/register": "npm:1.12.1"
